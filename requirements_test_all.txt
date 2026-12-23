@@ -881,7 +881,7 @@ rachiopy==0.1.4
 regenmaschine==2.1.0
 
 # homeassistant.components.python_script
-restrictedpython==5.0
+restrictedpython==8.4
 
 # homeassistant.components.rflink
 rflink==0.0.54
