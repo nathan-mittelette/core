@@ -37,7 +37,7 @@ pycryptodome>=3.6.6
 urllib3>=1.24.3
 
 # Constrain httplib2 to protect against CVE-2020-11078
-httplib2>=0.18.0
+httplib2>=0.32.0
 
 # This is a old unmaintained library and is replaced with pycryptodome
 pycrypto==1000000000.0.0
